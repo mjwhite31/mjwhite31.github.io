@@ -1,0 +1,5 @@
+cp.imagesJSONCacheForLocal=true;cp.imageToJSONPathMap={ 
+"dr/17808_1024_1024Tr60.png": "img1.json",
+"dr/5498_1024_1024Tr60.png": "img2.json",
+"dr/loading.gif": "img3.json",
+"___":"___"};
