@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- NOTE: The following sections and elements are currently hidden:
+  - Instructor-Led Training (ILT) section (entire section is hidden via CSS)
+  - Instructor-Led Training (ILT) navigation link (hidden in navbar)
+  These are preserved in the code for future restoration. -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Matthew White's Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px;
+    }
+
+    .hero {
+      height: 100vh;
+      background-color: #ffffff;
+      background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c2dfe5' fill-opacity='0.94' fill-rule='evenodd'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero .welcome-text { font-size: 2rem; max-width: 750px; }
+    .hero .welcome-text p { font-size: 1.25rem; }
+    .hero img.profile { width: 400px; height: 400px; object-fit: cover; border-radius: 50%; }
+    .scroll-down { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); text-decoration: none; color: #333; font-size: 2rem; animation: bounce 2s infinite; padding: .5rem .75rem; border-radius: 9999px; }
+    .scroll-down:hover { background: rgba(13, 110, 253, 0.08); }
+    .scroll-down:focus-visible { outline: 2px solid #0d6efd; outline-offset: 2px; }
+    @keyframes bounce { 0%,20%,50%,80%,100%{transform:translate(-50%,0);}40%{transform:translate(-50%,-10px);}60%{transform:translate(-50%,-5px);} }
+    .training-card img { height: 150px; object-fit: cover; object-position: top center; }
+    .section-1 { background-color: #dee2e6; }
+    .section-2 { background-color: #ffffff; }
+    .section-3 { background-color: #f8f9fa; }
+    .contact-section { background-color: #f8f9fa; }
+    .row.g-4.justify-content-center { justify-content: center; }
+
+    /* Hidden temporarily: ILT section and nav link */
+    #ilt, .nav-link[href='#ilt'] { display: none !important; }
+
+    /* Subtle card shadow and hover effect */
+    .training-card {
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: none;
+      border-radius: 1rem;
+    }
+    .training-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Styling for training details sections */
+    .training-detail {
+      background: #f9fafb;
+      border-left: 5px solid #0d6efd;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    .training-detail h3 {
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+    .anchor-links {
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div id="top"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">MatthewWhite.info</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#elearning-modules">eLearning Modules</a></li>
+          <!-- ILT nav link hidden temporarily -->
+          <li class="nav-item"><a class="nav-link" href="#vilt">Virtual Instructor-Led Training (VILT)</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-auto d-flex justify-content-center align-items-center me-3">
+          <img src="/img/Matt.jpg" alt="Profile Photo" class="profile mt-3 mt-md-0 ps-2">
+        </div>
+        <div class="col d-flex align-items-center">
+          <div class="welcome-text">
+            <h1>Welcome</h1>
+            <p>My name is Matthew White, and I'm an instructional designer, trainer, and eLearning developer.</p>
+            <p>I specialize in <strong>creating engaging, effective learning experiences</strong> in both in-person and virtual spaces.</p>
+            <p>I am <strong>passionate about learning and development</strong> because it's my way to be the change that I want to see in the world.</p>
+            <p>Scroll down to see example projects, learn about my design process, or <a href="https://www.linkedin.com/in/checkoutmatt">check out my resume</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#intro" class="scroll-down" aria-label="Scroll to eLearning Modules"><i class="bi bi-chevron-down"></i></a>
+  </section>
+  
+  <!-- New Intro Section -->
+  <section id="intro" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">My Design Philosophy:</h2>
+      <p class="text-center"><ul>
+        <li>My design philosophy is learner-centered, emphasizing practical, relevant experiences that adults can immediately apply in their roles.</li>&nbsp;
+        <li>I believe in empowering learners, not overwhelming them — which means creating content that is streamlined, purposeful, and respectful of their time.</li>&nbsp;
+        <li>I use proven frameworks like ADDIE to guide a clear, thoughtful process from analysis to evaluation.</li>&nbsp;
+        <li>I prioritize visual clarity and accessibility, drawing on tools like Captivate and Canva to present content that is both engaging and easy to navigate.</li>&nbsp;
+        <li>I integrate interactive elements to increase learner engagement and encourage exploration, especially in eLearning environments.</li>&nbsp;
+        <li>I focus on real-world tasks and measurable outcomes, ensuring that training is not just informative but actionable.</li>&nbsp;
+        <li>I believe that training is a living process, so I build in opportunities for feedback, revision, and ongoing improvement.</li>      
+      </p>
+    </div>
+  </section>
+  
+  
+  <section id="elearning-modules" class="py-5 section-1">
+    <div class="container">
+      <h2 class="text-center mb-4">eLearning Modules</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/FieldSafetyTraining.png" class="card-img-top" alt="Field Safety Training">
+            <div class="card-body">
+              <h5 class="card-title"><a href="#training1" class="text-decoration-none text-dark">Field Safety Training</a></h5>
+              <p class="card-text">An eLearning course equipping social workers with practical strategies for safe community work.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/QualityImprovementTraining.png" class="card-img-top" alt="Quality Improvement Training">
+            <div class="card-body">
+              <h5 class="card-title"><a href="#training2" class="text-decoration-none text-dark">Quality Improvement Training</a></h5>
+              <p class="card-text">A scenario-driven introduction to Quality Improvement using Lean Six Sigma concepts.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="Coming soon">
+            <div class="card-body">
+              <h5 class="card-title">Coming Soon</h5>
+              <p class="card-text">Another eLearning module is in development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="training-details" class="py-5 section-2">
+    <div class="container">
+      <h2 class="text-center mb-5">Training Details</h2>
+
+      <div id="training1" class="training-detail">
+        <h3>Field Safety Training</h3>
+        <p>This eLearning module is designed to help social workers and case managers prepare for and conduct safe home visits. Through interactive branching scenarios, learners make decisions that influence the safety and outcomes of client interactions.</p>
+        <p><a href="https://www.matthewwhite.info/projects/FieldSafetyTraining/index.html">Click here to view this training.</a></p>
+        <ul>
+          <li><strong>Format:</strong> Self-paced eLearning developed in Adobe Captivate</li>
+          <li><strong>Audience:</strong> Social workers, case managers, and field-based staff</li>
+          <li><strong>Objectives:</strong>
+            <ul>
+              <li>Recognize environmental and behavioral red flags</li>
+              <li>Apply de-escalation and exit strategies</li>
+              <li>Document safety concerns according to agency policy</li>
+            </ul>
+          </li>
+        </ul>
+        <a href="https://www.matthewwhite.info/Case_Studies/Field_Safety_Training_Case_Study.pdf">View a case study on this training that includes the development steps, learning objectives linked to the ADDIE model, and evaluation considerations to measure outcomes.</a>
+        <div class="anchor-links">
+          <a href="#elearning-modules" class="btn btn-outline-primary btn-sm me-2"><i class="bi bi-arrow-up"></i> Back to eLearning Modules</a>
+          <a href="#top" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house"></i> Back to Top</a>
+        </div>
+      </div>
+
+      <div id="training2" class="training-detail">
+        <h3>Quality Improvement Training</h3>
+        <p>This interactive course introduces Lean Six Sigma principles through a workplace scenario. Learners guide a character through common process challenges, applying the DMAIC framework to solve real problems in service delivery.</p>
+         <p><a href="https://www.matthewwhite.info/projects/QualityImprovementTraining/index.html">Click here to view this training.</a></p>
+        <ul>
+          <li><strong>Format:</strong> eLearning with interactive decision-making</li>
+          <li><strong>Audience:</strong> Staff engaged in continuous improvement initiatives</li>
+          <li><strong>Objectives:</strong>
+            <ul>
+              <li>Define process improvement opportunities</li>
+              <li>Identify waste using Lean concepts</li>
+              <li>Apply measurement and root cause analysis tools</li>
+            </ul>
+          </li>
+        </ul>
+        <a href="https://matthewwhite.info/Case_Studies/Quality_Improvement_Training_Case_Study.pdf">View a case study on this training that includes the development steps, learning objectives linked to the ADDIE model, and evaluation considerations</a>
+        <div class="anchor-links">
+          <a href="#elearning-modules" class="btn btn-outline-primary btn-sm me-2"><i class="bi bi-arrow-up"></i> Back to eLearning Modules</a>
+          <a href="#top" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house"></i> Back to Top</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ilt" class="py-5 section-3">
+    <div class="container">
+      <h2 class="text-center mb-4">Instructor-Led Training (ILT)</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="ILT placeholder 1">
+            <div class="card-body">
+              <h5 class="card-title">ILT Placeholder 1</h5>
+              <p class="card-text">A forthcoming ILT course will be showcased here.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="ILT placeholder 2">
+            <div class="card-body">
+              <h5 class="card-title">ILT Placeholder 2</h5>
+              <p class="card-text">A forthcoming ILT course will be showcased here.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="ILT placeholder 3">
+            <div class="card-body">
+              <h5 class="card-title">ILT Placeholder 3</h5>
+              <p class="card-text">A forthcoming ILT course will be showcased here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="ilt-details" class="training-detail">
+        <div class="container">
+          <h3>Instructor-Led Training (ILT) Details — Coming Soon</h3>
+          <p>Details for upcoming Instructor-Led Training sessions will be added here. This section will include information on course structure, objectives, delivery format, and participant outcomes once available.</p>
+          <ul>
+            <li><strong>Format:</strong> In-person classroom or hybrid training</li>
+            <li><strong>Audience:</strong> Staff participating in live workshops or hands-on sessions</li>
+            <li><strong>Expected Outcomes:</strong> Skill-building, collaboration, and facilitated discussion</li>
+          </ul>
+          <div class="anchor-links">
+            <a href="#ilt" class="btn btn-outline-primary btn-sm me-2"><i class="bi bi-arrow-up"></i> Back to ILT</a>
+            <a href="#top" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house"></i> Back to Top</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section id="vilt" class="py-5 section-1">
+    <div class="container">
+      <h2 class="text-center mb-4">Virtual Instructor-Led Training (VILT)</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/MicrosoftExcelTraining.png" class="card-img-top" alt="Microsoft Excel Training VILT">
+            <div class="card-body">
+              <h5 class="card-title"><a href="#training3" class="text-decoration-none text-dark">Microsoft Excel Training</a></h5>
+              <p class="card-text">A Teams-based VILT using real spreadsheets and problem scenarios drawn from day-to-day work.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="VILT placeholder 1">
+            <div class="card-body">
+              <h5 class="card-title">VILT Placeholder 1</h5>
+              <p class="card-text">A forthcoming VILT session will be showcased here.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card training-card h-100">
+            <img src="/img/comingsoon.png" class="card-img-top" alt="VILT placeholder 2">
+            <div class="card-body">
+              <h5 class="card-title">VILT Placeholder 2</h5>
+              <p class="card-text">A forthcoming VILT session will be showcased here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="training3" class="training-detail">
+        <div class="container">
+          <h3>Microsoft Excel Training (VILT)</h3>
+          <p>This virtual Instructor-led Training was delivered over Microsoft Teams. Participants worked with real organizational spreadsheets to solve practical problems they encounter in day-to-day work, focusing on efficiency, accuracy, and reproducibility.</p>
+        <ul>
+          <li><strong>Format:</strong> Live, facilitator-led via Teams with hands-on exercises</li>
+          <li><strong>Audience:</strong> Staff who regularly manipulate data in Excel</li>
+          <li><strong>Outcomes:</strong> Improve confidence with formulas, filtering/sorting, and error-checking</li>
+        </ul>
+          <div class="anchor-links">
+            <a href="#vilt" class="btn btn-outline-primary btn-sm me-2"><i class="bi bi-arrow-up"></i> Back to VILT</a>
+            <a href="#top" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house"></i> Back to Top</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 contact-section">
+    <div class="container">
+      <p>Let's connect! Reach out to me on <a href="https://www.linkedin.com/in/checkoutmatt/">LinkedIn</a></p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
